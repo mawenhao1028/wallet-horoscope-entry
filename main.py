@@ -16,13 +16,14 @@ OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
 MAX_CHARS = 140
 MAX_WORDS = 20
 
-# Saturn (limits, discipline, being told no) in opposition to a stop-loss:
-# the aspect says your own risk control is the thing working against you.
-# Then the three "blessings" of the week: red candles, the 3 a.m. balance
-# check, and the cope of calling chart-staring research.
+# A square is the horoscope's aspect of friction; Saturn is the planet of
+# limits and being told no. So "Saturn squares your wallet" is literally
+# true: something is blocking your money from moving. Then the week's
+# "blessings" are the 3 a.m. balance check and the arithmetic every holder
+# has done once -- paying more in gas to recover a position than it is worth.
 LINE = (
-    "Saturn opposes your stop-loss: a favourable week for red candles, "
-    "3 a.m. balance checks, and calling it research."
+    "Saturn squares your wallet: a favourable week for 3 a.m. balance "
+    "checks, $4 gas to move $3 of dust."
 )
 
 
